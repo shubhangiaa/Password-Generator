@@ -53,11 +53,21 @@ function App() {
   ])
 
   return (
-    <div className="min-h-screen bg-slate-950 flex items-center justify-center px-4 py-8">
+    <div className="min-h-screen sm:h-full w-full bg-slate-950 flex items-center justify-center px-4 py-8">
 
       {/* Main Card */}
-      <div className="w-full max-w-2xl bg-slate-900 border border-slate-700 rounded-2xl shadow-2xl p-5 sm:p-7">
-
+      <div className="
+  w-full
+  max-w-md
+  lg:max-w-6xl
+  bg-slate-900
+  border border-slate-700
+  rounded-2xl
+  shadow-2xl
+  p-5
+  sm:p-7
+  lg:p-8
+">
         {/* Heading */}
         <div className="text-center mb-6">
           <h1 className="text-3xl sm:text-4xl font-bold text-white">
@@ -76,7 +86,7 @@ function App() {
           <input
             type="text"
             value={password}
-            className="outline-none w-full py-3 px-4 bg-slate-800 text-slate-200 placeholder-slate-500"
+            className="outline-none w-full py-3 px-4 bg-slate-800 text-slate-200 placeholder-slate-300 "
             placeholder="Your generated password"
             readOnly
             ref={passwordRef}
@@ -111,12 +121,12 @@ function App() {
 
             <label
               htmlFor="cursor"
-              className="text-sm font-medium text-slate-300"
+              className="text-sm sm:text-lg font-medium text-slate-300"
             >
               Password Length
             </label>
 
-            <span className="text-indigo-400 font-bold text-lg">
+            <span className="text-indigo-400 sm:text-lg font-bold text-lg">
               {length}
             </span>
 
@@ -128,7 +138,7 @@ function App() {
             max={25}
             value={length}
             id="cursor"
-            className="w-full accent-indigo-500 cursor-pointer"
+            className="w-full sm:text-lg  accent-indigo-500 cursor-pointer"
             onChange={(e) => {
               setlength(e.target.value)
             }}
@@ -145,7 +155,7 @@ function App() {
         {/* Options */}
         <div>
 
-          <h2 className="text-sm font-semibold text-slate-300 mb-3">
+          <h2 className="text-sm sm:text-lg font-semibold text-slate-300 mb-3">
             Password Options
           </h2>
 
@@ -167,7 +177,7 @@ function App() {
               />
 
               <div>
-                <p className="text-sm font-medium text-white">
+                <p className="text-sm sm:text-lg font-medium text-white">
                   Numbers
                 </p>
                 <p className="text-xs text-slate-500">
@@ -194,7 +204,7 @@ function App() {
               />
 
               <div>
-                <p className="text-sm font-medium text-white">
+                <p className="text-sm sm:text-lg font-medium text-white">
                   Special Symbols
                 </p>
                 <p className="text-xs text-slate-500">
@@ -221,7 +231,7 @@ function App() {
               />
 
               <div>
-                <p className="text-sm font-medium text-white">
+                <p className="text-sm sm:text-lg font-medium text-white">
                   Capital Letters
                 </p>
                 <p className="text-xs text-slate-500">
@@ -248,7 +258,7 @@ function App() {
               />
 
               <div>
-                <p className="text-sm font-medium text-white">
+                <p className="text-sm sm:text-lg font-medium text-white">
                   Small Letters
                 </p>
                 <p className="text-xs text-slate-500">
